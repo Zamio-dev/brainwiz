@@ -1,0 +1,35 @@
+
+# Deny everything by default
+**
+
+# Required build configuration
+!Dockerfile
+!package.json
+!package-lock.json
+!index.html
+!nginx.conf
+
+# Application source
+!src/
+!src/**
+
+# Static assets
+!public/
+!public/**
+
+# Defensive exclusions
+**/.env
+**/.env.*
+**/.npmrc
+**/.git
+**/.git/**
+**/.ssh/**
+**/.aws/**
+**/*.pem
+**/*.key
+**/*.p12
+**/*.pfx
+**/*.jks
+**/*.log
+**/.DS_Store
+**/._*

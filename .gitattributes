@@ -1,0 +1,19 @@
+# Normalize source and configuration files to LF.
+* text=auto eol=lf
+
+# Preserve binary assets.
+*.webp binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.ico binary
+*.ttf binary
+*.otf binary
+*.woff binary
+*.woff2 binary
+
+# Preserve original third-party license documents.
+public/assets/fonts/*LICENSE.txt -text whitespace=-trailing-space
+
+# Preserve upstream SVG license document.
+public/assets/icons/phone-LICENSE.txt -text whitespace=-trailing-space

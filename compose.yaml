@@ -1,0 +1,37 @@
+
+name: brainwiz-final
+
+services:
+  web:
+    image: brainwiz-web:distroless-final
+
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    platform: linux/arm64
+
+    user: "65532:65532"
+
+    ports:
+      - "127.0.0.1:8082:8080"
+
+    restart: unless-stopped
+
+    read_only: true
+
+    cap_drop:
+      - ALL
+
+    security_opt:
+      - no-new-privileges:true
+
+    tmpfs:
+      - /run:rw,nosuid,nodev,noexec,size=8m
+      - /var/lib/nginx/tmp:rw,nosuid,nodev,noexec,size=16m
+
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"

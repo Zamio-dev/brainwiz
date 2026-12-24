@@ -1,0 +1,50 @@
+# Dependencies
+node_modules/
+
+# Generated application output
+/dist/
+/coverage/
+.vite/
+.cache/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Credentials and private keys
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.tfstate
+*.tfstate.*
+.aws/
+.ssh/
+.npmrc
+
+# Python generated files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+*.bak
+
+# Operating system files
+.DS_Store
+._*
+Thumbs.db
+
+# Local editor settings
+.idea/
+.vscode/
+
+# Temporary Docker testing
+/compose.candidate.yaml
+/compose.override.yaml
