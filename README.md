@@ -179,3 +179,24 @@ Before enabling public enquiries:
 - Implement server-side abuse prevention.
 - Apply least-privilege IAM permissions.
 - Configure request throttling and bounded
+
+## Automated Traffic Protection
+
+Brainwiz uses native Nginx controls to restrict
+identified AI crawlers and excessive automated traffic.
+
+- Selective crawler restrictions through robots.txt.
+- HTTP 403 for identified unwanted AI user agents.
+- Per-IP request rate: 10 requests per second.
+- Request burst allowance: 40.
+- Concurrent request limit: 20 per IP.
+- HTTP 429 for requests rejected by traffic limits.
+- Lightweight scanner-detection endpoint.
+- Health endpoint exempt from traffic limits.
+- Conventional search crawler user agents permitted.
+
+No additional runtime dependencies, containers,
+proxies or AWS services are required.
+
+These controls are packaged inside the immutable
+container image.

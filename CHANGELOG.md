@@ -35,3 +35,14 @@ The project follows Semantic Versioning.
 - AWS enquiry integration.
 - Automated Launch Template provisioning.
 - CI/CD implementation.
+
+### Automated Traffic Protection
+
+- Added selective AI crawler restrictions.
+- Added public robots.txt crawler policy.
+- Added native Nginx user-agent filtering.
+- Added per-IP request and concurrency limits.
+- Added harmless scanner-detection logging.
+- Preserved conventional search crawler access.
+- Preserved the minimal ARM64 distroless runtime.
+- Added no runtime dependencies or AWS services.
