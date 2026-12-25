@@ -3,33 +3,35 @@
 # Stage 1: Compile the frontend
 FROM node:24-alpine@sha256:d113b57989a96e3d0815c7ac54fd3f86d3e65abfb60bba336fd39f9a7db1a31c AS build
 
+RUN apk add --no-cache --upgrade \
+    busybox=1.38.0-r13 \
+    busybox-binsh=1.38.0-r13 \
+    ssl_client=1.38.0-r13
+
 WORKDIR /app
 
-COPY package.json package-lock.json ./
+RUN chown node:node /app
 
-RUN npm ci --no-audit --no-fund
+USER node
 
-COPY index.html ./
-COPY src/ ./src/
-COPY public/ ./public/
+COPY --chown=node:node package.json package-lock.json ./
 
-RUN npm run build \
-    && test -s dist/index.html
+RUN npm ci --ignore-scripts --no-audit --no-fund
 
-# Stage 2: Minimal production runtime
-FROM cgr.dev/chainguard/nginx@sha256:fc653a040834a4ea92465d531ef1e1ca62b3333570186684cd456aa893c60e37 AS runtime
+COPY --chown=node:node vite.config.js index.html ./
+COPY --chown=node:node LICENSE THIRD_PARTY_NOTICES.md ./
+COPY --chown=node:node src/ ./src/
+COPY --chown=node:node public/ ./public/
 
-COPY --chown=0:0 nginx.conf /etc/nginx/nginx.conf
+RUN --network=none npm run build \
+    && test -s dist/index.html \
+    && test -s dist/licenses/third-party-licenses.md \
+    && cp LICENSE dist/licenses/LICENSE \
+    && cp THIRD_PARTY_NOTICES.md dist/licenses/THIRD_PARTY_NOTICES.md
 
-COPY --from=build --chown=0:0 \
-    /app/dist/ /usr/share/nginx/html/
+# Stage 2: Website-only OCI application artifact
+# This image is mounted as data, not executed.
+FROM scratch AS site
 
-USER 65532:65532
-
-EXPOSE 8080
-
-STOPSIGNAL SIGQUIT
-
-ENTRYPOINT ["/usr/sbin/nginx"]
-
-CMD ["-c", "/etc/nginx/nginx.conf", "-e", "/dev/stderr", "-g", "daemon off;"]
+COPY --from=build --chown=0:0 /app/dist/ /html/
+COPY --chown=0:0 nginx.conf /nginx.conf

@@ -1,23 +1,27 @@
-
-name: brainwiz-final
+name: brainwiz-split
 
 services:
   web:
-    image: brainwiz-web:distroless-final
-
-    build:
-      context: .
-      dockerfile: Dockerfile
-
+    image: cgr.dev/chainguard/nginx@sha256:fc653a040834a4ea92465d531ef1e1ca62b3333570186684cd456aa893c60e37
     platform: linux/arm64
+    pull_policy: missing
+    cpus: 1.0
+    mem_limit: 128m
+    memswap_limit: 128m
+    pids_limit: 64
+
+    entrypoint:
+      - /usr/sbin/nginx
+
+    command:
+      - -c
+      - /opt/brainwiz-release/nginx.conf
+      - -e
+      - /dev/stderr
+      - -g
+      - "daemon off;"
 
     user: "65532:65532"
-
-    ports:
-      - "127.0.0.1:8082:8080"
-
-    restart: unless-stopped
-
     read_only: true
 
     cap_drop:
@@ -29,6 +33,18 @@ services:
     tmpfs:
       - /run:rw,nosuid,nodev,noexec,size=8m
       - /var/lib/nginx/tmp:rw,nosuid,nodev,noexec,size=16m
+
+    volumes:
+      - type: image
+        source: "${BRAINWIZ_SITE_IMAGE:?Set BRAINWIZ_SITE_IMAGE}"
+        target: /opt/brainwiz-release
+        read_only: true
+
+    ports:
+      - "${BRAINWIZ_BIND_ADDRESS:-127.0.0.1}:${BRAINWIZ_HTTP_PORT:-8086}:8080"
+
+    restart: unless-stopped
+    stop_signal: SIGQUIT
 
     logging:
       driver: json-file

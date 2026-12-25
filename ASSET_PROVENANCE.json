@@ -1,0 +1,344 @@
+{
+  "schema_version": "1.0.0",
+  "project": "Brainwiz",
+  "generated_at": "2026-12-25T08:18:12.241030+00:00",
+  "scope": "Five external SVG icons and five font binaries",
+  "inventory_complete": false,
+  "assets": [
+    {
+      "asset": "public/assets/icons/facebook.svg",
+      "asset_type": "svg_icon",
+      "upstream_project": "Tabler Icons",
+      "upstream_repository": "https://github.com/tabler/tabler-icons",
+      "upstream_revision": "169bd1f5f60ebfd2db9c9f74b8eb0f10fd860621",
+      "source_url": "https://raw.githubusercontent.com/tabler/tabler-icons/169bd1f5f60ebfd2db9c9f74b8eb0f10fd860621/icons/outline/brand-facebook.svg",
+      "license_spdx": "MIT",
+      "copyright": "Copyright (c) 2020-2026 Paweł Kuna",
+      "license_file": "public/assets/icons/LICENSE.txt",
+      "license_sha256": "b740a1d46122672da62833e97f7e7c8a13fa85cbc7445b584b297cc00dde93db",
+      "local_sha256": "e0af51af28edfb8a59dbe04ea76f5ad9567c35f493d5d8517adea6f4bdc5a8e9",
+      "upstream_sha256": "988ff96ecbe45d03f9105aa76e36dcdd7fbf5e88dce2fb648b116ee5d8f464ff",
+      "exact_byte_match": false,
+      "normalized_structure_match": true,
+      "observed_differences": [
+        "Website-exported SVG class attribute",
+        "Additional invisible bounding-box path",
+        "Possible serialization differences"
+      ],
+      "external_dependencies": [],
+      "static_security_screen": "PASS",
+      "provenance_status": "VERIFIED_NORMALIZED_MATCH",
+      "trademark_review": "PENDING_BRAND_USAGE_REVIEW"
+    },
+    {
+      "asset": "public/assets/icons/instagram.svg",
+      "asset_type": "svg_icon",
+      "upstream_project": "Tabler Icons",
+      "upstream_repository": "https://github.com/tabler/tabler-icons",
+      "upstream_revision": "169bd1f5f60ebfd2db9c9f74b8eb0f10fd860621",
+      "source_url": "https://raw.githubusercontent.com/tabler/tabler-icons/169bd1f5f60ebfd2db9c9f74b8eb0f10fd860621/icons/outline/brand-instagram.svg",
+      "license_spdx": "MIT",
+      "copyright": "Copyright (c) 2020-2026 Paweł Kuna",
+      "license_file": "public/assets/icons/LICENSE.txt",
+      "license_sha256": "b740a1d46122672da62833e97f7e7c8a13fa85cbc7445b584b297cc00dde93db",
+      "local_sha256": "a0a8bbeacfde26df6bc5c917f044454df13ed49439c3412af6c4afcc8dffda7d",
+      "upstream_sha256": "04bd4b7ca2a7f1052dbf9fc072128b20589d95abbe505e02c5750c81d285e172",
+      "exact_byte_match": false,
+      "normalized_structure_match": true,
+      "observed_differences": [
+        "Website-exported SVG class attribute",
+        "Additional invisible bounding-box path",
+        "Possible serialization differences"
+      ],
+      "external_dependencies": [],
+      "static_security_screen": "PASS",
+      "provenance_status": "VERIFIED_NORMALIZED_MATCH",
+      "trademark_review": "PENDING_BRAND_USAGE_REVIEW"
+    },
+    {
+      "asset": "public/assets/icons/linkedin.svg",
+      "asset_type": "svg_icon",
+      "upstream_project": "Tabler Icons",
+      "upstream_repository": "https://github.com/tabler/tabler-icons",
+      "upstream_revision": "169bd1f5f60ebfd2db9c9f74b8eb0f10fd860621",
+      "source_url": "https://raw.githubusercontent.com/tabler/tabler-icons/169bd1f5f60ebfd2db9c9f74b8eb0f10fd860621/icons/outline/brand-linkedin.svg",
+      "license_spdx": "MIT",
+      "copyright": "Copyright (c) 2020-2026 Paweł Kuna",
+      "license_file": "public/assets/icons/LICENSE.txt",
+      "license_sha256": "b740a1d46122672da62833e97f7e7c8a13fa85cbc7445b584b297cc00dde93db",
+      "local_sha256": "99e3efb2cefc3b439ec1316f09ae47995854e2be9a81fe2acb517b641b72a6ec",
+      "upstream_sha256": "9896ef7ec6eda6755029ccf967645f3f95fb2ae2c6a40f44a4e4c7f55d672ba2",
+      "exact_byte_match": false,
+      "normalized_structure_match": true,
+      "observed_differences": [
+        "Website-exported SVG class attribute",
+        "Additional invisible bounding-box path",
+        "Possible serialization differences"
+      ],
+      "external_dependencies": [],
+      "static_security_screen": "PASS",
+      "provenance_status": "VERIFIED_NORMALIZED_MATCH",
+      "trademark_review": "PENDING_BRAND_USAGE_REVIEW"
+    },
+    {
+      "asset": "public/assets/icons/phone.svg",
+      "asset_type": "svg_icon",
+      "upstream_project": "Tabler Icons",
+      "upstream_repository": "https://github.com/tabler/tabler-icons",
+      "upstream_revision": "169bd1f5f60ebfd2db9c9f74b8eb0f10fd860621",
+      "source_url": "https://raw.githubusercontent.com/tabler/tabler-icons/169bd1f5f60ebfd2db9c9f74b8eb0f10fd860621/icons/outline/phone.svg",
+      "license_spdx": "MIT",
+      "copyright": "Copyright (c) 2020-2026 Paweł Kuna",
+      "license_file": "public/assets/icons/LICENSE.txt",
+      "license_sha256": "b740a1d46122672da62833e97f7e7c8a13fa85cbc7445b584b297cc00dde93db",
+      "local_sha256": "7d623f5eb23a20a9384f9f7567c8954d13683cb12b3620562ca50c1a49770291",
+      "upstream_sha256": "4659f9041061912c6382c6fde8d2455105ce2f29145df862d81d22f3a73f83e6",
+      "exact_byte_match": false,
+      "normalized_structure_match": true,
+      "observed_differences": [
+        "Website-exported SVG class attribute",
+        "Additional invisible bounding-box path",
+        "Possible serialization differences"
+      ],
+      "external_dependencies": [],
+      "static_security_screen": "PASS",
+      "provenance_status": "VERIFIED_NORMALIZED_MATCH",
+      "trademark_review": "NOT_APPLICABLE_TO_GENERIC_PHONE_SYMBOL"
+    },
+    {
+      "asset": "public/assets/icons/whatsapp.svg",
+      "asset_type": "svg_icon",
+      "upstream_project": "Tabler Icons",
+      "upstream_repository": "https://github.com/tabler/tabler-icons",
+      "upstream_revision": "169bd1f5f60ebfd2db9c9f74b8eb0f10fd860621",
+      "source_url": "https://raw.githubusercontent.com/tabler/tabler-icons/169bd1f5f60ebfd2db9c9f74b8eb0f10fd860621/icons/outline/brand-whatsapp.svg",
+      "license_spdx": "MIT",
+      "copyright": "Copyright (c) 2020-2026 Paweł Kuna",
+      "license_file": "public/assets/icons/LICENSE.txt",
+      "license_sha256": "b740a1d46122672da62833e97f7e7c8a13fa85cbc7445b584b297cc00dde93db",
+      "local_sha256": "93b05500151061d269532bcce32dff0bd79af1d3f86ed0510c5ce059d37bb3c6",
+      "upstream_sha256": "d3f7da3da1660b3c161bee85e1b0c8506cdefbbed6a30035cffcac360391b09f",
+      "exact_byte_match": false,
+      "normalized_structure_match": true,
+      "observed_differences": [
+        "Website-exported SVG class attribute",
+        "Additional invisible bounding-box path",
+        "Possible serialization differences"
+      ],
+      "external_dependencies": [],
+      "static_security_screen": "PASS",
+      "provenance_status": "VERIFIED_NORMALIZED_MATCH",
+      "trademark_review": "PENDING_BRAND_USAGE_REVIEW"
+    },
+    {
+      "asset": "public/assets/fonts/Inter_400Regular.ttf",
+      "asset_type": "font",
+      "family": "Inter",
+      "weight": 400,
+      "embedded_version": [
+        "Version 4.001;git-66647c0bb"
+      ],
+      "font_format": "static TrueType",
+      "upstream_repository": "https://github.com/rsms/inter",
+      "license_spdx": "OFL-1.1",
+      "license_file": "public/assets/fonts/Inter-LICENSE.txt",
+      "license_sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57",
+      "local_sha256": "a414b48aa577ef2c62ebb135341ddeef33ee26a4f5dc9f787f93c1aab08ebb50",
+      "embedded_copyright": [
+        "Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)"
+      ],
+      "embedded_license": [
+        "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org"
+      ],
+      "embedded_license_url": [
+        "https://openfontlicense.org"
+      ],
+      "exact_binary_provenance": "UNRESOLVED",
+      "modification_history": "UNVERIFIED",
+      "local_font_modified_by_this_implementation": false,
+      "disposition": "RETAIN_CONDITIONALLY",
+      "owner_approved_retention": true,
+      "redistribution_clearance": "PENDING_CONSOLIDATED_REVIEW",
+      "historical_version_reference": "https://github.com/google/fonts/commit/e1d6480102fed30739fead0faee463101f892c8f",
+      "historical_version_corroborated": true,
+      "residual_uncertainty": "Exact binary origin and transformation history have not been established. Retention does not constitute complete redistribution clearance."
+    },
+    {
+      "asset": "public/assets/fonts/Inter_700Bold.ttf",
+      "asset_type": "font",
+      "family": "Inter",
+      "weight": 700,
+      "embedded_version": [
+        "Version 4.001;git-66647c0bb"
+      ],
+      "font_format": "static TrueType",
+      "upstream_repository": "https://github.com/rsms/inter",
+      "license_spdx": "OFL-1.1",
+      "license_file": "public/assets/fonts/Inter-LICENSE.txt",
+      "license_sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57",
+      "local_sha256": "fbe825cbfc749317f57a1433d3905aa9d3f388732fd29b8e8a36f34845e3bc3e",
+      "embedded_copyright": [
+        "Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)"
+      ],
+      "embedded_license": [
+        "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org"
+      ],
+      "embedded_license_url": [
+        "https://openfontlicense.org"
+      ],
+      "exact_binary_provenance": "UNRESOLVED",
+      "modification_history": "UNVERIFIED",
+      "local_font_modified_by_this_implementation": false,
+      "disposition": "RETAIN_CONDITIONALLY",
+      "owner_approved_retention": true,
+      "redistribution_clearance": "PENDING_CONSOLIDATED_REVIEW",
+      "historical_version_reference": "https://github.com/google/fonts/commit/e1d6480102fed30739fead0faee463101f892c8f",
+      "historical_version_corroborated": true,
+      "residual_uncertainty": "Exact binary origin and transformation history have not been established. Retention does not constitute complete redistribution clearance."
+    },
+    {
+      "asset": "public/assets/fonts/NotoSansMalayalam-Regular.ttf",
+      "asset_type": "font",
+      "family": "Noto Sans Malayalam",
+      "weight": 400,
+      "embedded_version": [
+        "Version 2.001; ttfautohint (v1.8.3) -l 8 -r 50 -G 200 -x 14 -D mlym -f none -a qsq -X \"\""
+      ],
+      "font_format": "static TrueType",
+      "upstream_repository": "https://github.com/notofonts/malayalam",
+      "license_spdx": "OFL-1.1",
+      "license_file": "public/assets/fonts/Noto-LICENSE.txt",
+      "license_sha256": "075f91382875da1c4b491f1facf2586f55448705133264d98ce15cab6211b125",
+      "local_sha256": "5433f4a642b4325aa169a55c4c6b8d1c4a45c4e08bcd9cbe72888229709a8f2d",
+      "embedded_copyright": [
+        "Copyright 2018 Google Inc. All Rights Reserved."
+      ],
+      "embedded_license": [
+        "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
+      ],
+      "embedded_license_url": [
+        "http://scripts.sil.org/OFL"
+      ],
+      "exact_binary_provenance": "VERIFIED_DISTRIBUTION_MATCH",
+      "modification_history": "MATCHES_RETRIEVED_DISTRIBUTION_BINARY",
+      "local_font_modified_by_this_implementation": false,
+      "disposition": "RETAIN_VERIFIED_BINARY",
+      "owner_approved_retention": true,
+      "redistribution_clearance": "PENDING_CONSOLIDATED_REVIEW",
+      "verified_distribution": "Debian fonts-noto-core",
+      "verified_sources": [
+        {
+          "source": "https://deb.debian.org/debian/pool/main/f/fonts-noto/fonts-noto-core_20201225-1_all.deb::./usr/share/fonts/truetype/noto/NotoSansMalayalam-Regular.ttf",
+          "sha256": "5433f4a642b4325aa169a55c4c6b8d1c4a45c4e08bcd9cbe72888229709a8f2d"
+        },
+        {
+          "source": "https://deb.debian.org/debian/pool/main/f/fonts-noto/fonts-noto-core_20201225-2_all.deb::./usr/share/fonts/truetype/noto/NotoSansMalayalam-Regular.ttf",
+          "sha256": "5433f4a642b4325aa169a55c4c6b8d1c4a45c4e08bcd9cbe72888229709a8f2d"
+        },
+        {
+          "source": "https://deb.debian.org/debian/pool/main/f/fonts-noto/fonts-noto-core_20201225-6_all.deb::./usr/share/fonts/truetype/noto/NotoSansMalayalam-Regular.ttf",
+          "sha256": "5433f4a642b4325aa169a55c4c6b8d1c4a45c4e08bcd9cbe72888229709a8f2d"
+        }
+      ],
+      "distribution_signature_verification": "NOT_INDEPENDENTLY_PERFORMED"
+    },
+    {
+      "asset": "public/assets/fonts/NotoSansMalayalam-Bold.ttf",
+      "asset_type": "font",
+      "family": "Noto Sans Malayalam",
+      "weight": 700,
+      "embedded_version": [
+        "Version 2.001; ttfautohint (v1.8.3) -l 8 -r 50 -G 200 -x 14 -D mlym -f none -a qsq -X \"\""
+      ],
+      "font_format": "static TrueType",
+      "upstream_repository": "https://github.com/notofonts/malayalam",
+      "license_spdx": "OFL-1.1",
+      "license_file": "public/assets/fonts/Noto-LICENSE.txt",
+      "license_sha256": "075f91382875da1c4b491f1facf2586f55448705133264d98ce15cab6211b125",
+      "local_sha256": "abe54dff7c6539899f1208672ae4235207b3e6b8d49594e9ff02d972d5975a81",
+      "embedded_copyright": [
+        "Copyright 2018 Google Inc. All Rights Reserved."
+      ],
+      "embedded_license": [
+        "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
+      ],
+      "embedded_license_url": [
+        "http://scripts.sil.org/OFL"
+      ],
+      "exact_binary_provenance": "VERIFIED_DISTRIBUTION_MATCH",
+      "modification_history": "MATCHES_RETRIEVED_DISTRIBUTION_BINARY",
+      "local_font_modified_by_this_implementation": false,
+      "disposition": "RETAIN_VERIFIED_BINARY",
+      "owner_approved_retention": true,
+      "redistribution_clearance": "PENDING_CONSOLIDATED_REVIEW",
+      "verified_distribution": "Debian fonts-noto-core",
+      "verified_sources": [
+        {
+          "source": "https://deb.debian.org/debian/pool/main/f/fonts-noto/fonts-noto-core_20201225-1_all.deb::./usr/share/fonts/truetype/noto/NotoSansMalayalam-Bold.ttf",
+          "sha256": "abe54dff7c6539899f1208672ae4235207b3e6b8d49594e9ff02d972d5975a81"
+        },
+        {
+          "source": "https://deb.debian.org/debian/pool/main/f/fonts-noto/fonts-noto-core_20201225-2_all.deb::./usr/share/fonts/truetype/noto/NotoSansMalayalam-Bold.ttf",
+          "sha256": "abe54dff7c6539899f1208672ae4235207b3e6b8d49594e9ff02d972d5975a81"
+        },
+        {
+          "source": "https://deb.debian.org/debian/pool/main/f/fonts-noto/fonts-noto-core_20201225-6_all.deb::./usr/share/fonts/truetype/noto/NotoSansMalayalam-Bold.ttf",
+          "sha256": "abe54dff7c6539899f1208672ae4235207b3e6b8d49594e9ff02d972d5975a81"
+        }
+      ],
+      "distribution_signature_verification": "NOT_INDEPENDENTLY_PERFORMED"
+    },
+    {
+      "asset": "public/assets/fonts/PlayfairDisplay_400Regular.ttf",
+      "asset_type": "font",
+      "family": "Playfair Display",
+      "weight": 400,
+      "embedded_version": [
+        "Version 1.203"
+      ],
+      "font_format": "static TrueType",
+      "upstream_repository": "https://github.com/clauseggers/Playfair-Display",
+      "license_spdx": "OFL-1.1",
+      "license_file": "public/assets/fonts/Playfair-LICENSE.txt",
+      "license_sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e",
+      "local_sha256": "861f838d481d28cbbd4793e45dc02f01d04c81e06ed98ab2779ca152ace9f27b",
+      "embedded_copyright": [
+        "Copyright 2017 The Playfair Display Project Authors (https://github.com/clauseggers/Playfair-Display), with Reserved Font Name \"Playfair Display\"."
+      ],
+      "embedded_license": [
+        "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL"
+      ],
+      "embedded_license_url": [
+        "http://scripts.sil.org/OFL"
+      ],
+      "exact_binary_provenance": "UNRESOLVED",
+      "modification_history": "UNVERIFIED",
+      "local_font_modified_by_this_implementation": false,
+      "disposition": "RETAIN_CONDITIONALLY",
+      "owner_approved_retention": true,
+      "redistribution_clearance": "PENDING_CONSOLIDATED_REVIEW",
+      "historical_version_reference": "https://github.com/google/fonts/commit/1e1aa08e994ff7db50116e86ccc7b52a4e4ae5b8",
+      "historical_version_corroborated": true,
+      "residual_uncertainty": "Exact binary origin and transformation history have not been established. Retention does not constitute complete redistribution clearance.",
+      "reserved_font_name_review": "OPEN_MODIFICATION_HISTORY_UNVERIFIED"
+    }
+  ],
+  "pending_asset_reviews": [
+    "Inter exact binary provenance and modification history",
+    "Playfair Display exact binary provenance and modification history",
+    "Playfair Display reserved font name implications",
+    "Brand-specific trademark usage",
+    "Existing inline SVG provenance assessment",
+    "Consolidated redistribution licensing assessment"
+  ],
+  "publication_authorized": false,
+  "updated_at": "2026-12-25T08:28:58.052639+00:00",
+  "font_disposition": {
+    "owner_decision": "OPTION_A_RETAIN_ALL_EXISTING_FONTS",
+    "verified_binary_count": 2,
+    "conditional_retention_count": 3,
+    "font_replacement_count": 0,
+    "historical_investigation": "COMPLETE",
+    "licensing_clearance": "CONDITIONAL_PENDING_FINAL_REVIEW"
+  }
+}
