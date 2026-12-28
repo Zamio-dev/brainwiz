@@ -117,3 +117,63 @@ html{scroll-padding-top:94px}
 .location .branch b{display:block;color:var(--ink);font-size:.94rem}
 .location .registered-email{margin-top:14px;overflow-wrap:anywhere}
 .location .registered-email a{color:var(--green);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+
+/* Adjustable icon appearance */
+:root {
+    --contact-icon-color: #253c38;
+    --contact-icon-opacity: 0.9;
+
+    --footer-icon-color: #253c38;
+    --footer-icon-opacity: 0.8;
+
+}
+
+/* Contact section icons */
+#contact .direct img {
+    background-color: var(--contact-icon-color);
+    opacity: var(--contact-icon-opacity);
+}
+
+/* Footer social icons */
+footer .socials img {
+    background-color: var(--footer-icon-color);
+    opacity: var(--footer-icon-opacity);
+}
+
+/* Recolour SVG artwork without changing original files */
+#contact .direct img,
+footer .socials img {
+    mask-size: contain;
+    mask-position: center;
+    mask-repeat: no-repeat;
+    object-position: -9999px 0;
+}
+
+/* Individual SVG masks */
+img[src$="/phone.svg"] {
+    mask-image: url("/assets/icons/phone.svg");
+}
+
+img[src$="/whatsapp.svg"] {
+    mask-image: url("/assets/icons/whatsapp.svg");
+}
+
+img[src$="/instagram.svg"] {
+    mask-image: url("/assets/icons/instagram.svg");
+}
+
+img[src$="/facebook.svg"] {
+    mask-image: url("/assets/icons/facebook.svg");
+}
+
+img[src$="/linkedin.svg"] {
+    mask-image: url("/assets/icons/linkedin.svg");
+}
+
+
+
+@media (max-width: 650px) {
+    .contact-inner > .form {
+        order: -1;
+    }
+}

@@ -27,11 +27,13 @@ RUN --network=none npm run build \
     && test -s dist/index.html \
     && test -s dist/licenses/third-party-licenses.md \
     && cp LICENSE dist/licenses/LICENSE \
-    && cp THIRD_PARTY_NOTICES.md dist/licenses/THIRD_PARTY_NOTICES.md
+    && cp THIRD_PARTY_NOTICES.md dist/licenses/THIRD_PARTY_NOTICES.md \
+    && find dist -type d -exec chmod 0755 {} + \
+    && find dist -type f -exec chmod 0644 {} +
 
 # Stage 2: Website-only OCI application artifact
 # This image is mounted as data, not executed.
 FROM scratch AS site
 
 COPY --from=build --chown=0:0 /app/dist/ /html/
-COPY --chown=0:0 nginx.conf /nginx.conf
+COPY --chown=0:0 --chmod=0644 nginx.conf /nginx.conf
